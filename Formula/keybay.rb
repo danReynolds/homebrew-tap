@@ -7,23 +7,23 @@
 class Keybay < Formula
   desc "Encrypted local secrets vault that keeps plaintext out of .env files"
   homepage "https://github.com/danReynolds/keybay"
-  version "0.3.2"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/danReynolds/keybay/releases/download/keybay_cli-v0.3.2/keybay-0.3.2-macos-arm64.tar.gz"
-      sha256 "8a3caf4fd023750936a77c31ac578726096ed08c582a5ea791d7bfc22d83c585"
+      url "https://github.com/danReynolds/keybay/releases/download/keybay_cli-v0.6.0/keybay-0.6.0-macos-arm64.tar.gz"
+      sha256 "f3c7b7be2c078b142dfea91222d21a740fdf01d6102bbf6a9701d034e953f77b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danReynolds/keybay/releases/download/keybay_cli-v0.3.2/keybay-0.3.2-linux-arm64.tar.gz"
-      sha256 "337d738612d6b735cbcdac8c55040b1c26776123042a6b47dc9ec28a369faf55"
+      url "https://github.com/danReynolds/keybay/releases/download/keybay_cli-v0.6.0/keybay-0.6.0-linux-arm64.tar.gz"
+      sha256 "e9c2050f5b48dee23f4245dcae31d3920cf36b336848b32c0b008705feeb18d8"
     end
     on_intel do
-      url "https://github.com/danReynolds/keybay/releases/download/keybay_cli-v0.3.2/keybay-0.3.2-linux-x64.tar.gz"
-      sha256 "4dbfb48dedf87dc43690e07ced7f06576d2d64beaf635ef89ad46ff8b5adc309"
+      url "https://github.com/danReynolds/keybay/releases/download/keybay_cli-v0.6.0/keybay-0.6.0-linux-x64.tar.gz"
+      sha256 "28b2ab02953da93e75d95d466ad0255ccf8c700ee13c3521c53f6fe044320e91"
     end
   end
 
