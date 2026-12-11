@@ -7,23 +7,23 @@
 class Rk < Formula
   desc "Released by rk"
   homepage "https://github.com/danReynolds/release-kit"
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/danReynolds/release-kit/releases/download/v0.3.1/rk-0.3.1-macos-arm64.tar.gz"
-      sha256 "c2696d86a6095f9b4899e4bfedcc23a4f284451705d199199393d4335748dcd6"
+      url "https://github.com/danReynolds/release-kit/releases/download/v0.4.0/rk-0.4.0-macos-arm64.tar.gz"
+      sha256 "82d0c9a01b789e19e9caa4cb293bd268b049cb90701c1e46c3af7037dd7809a6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danReynolds/release-kit/releases/download/v0.3.1/rk-0.3.1-linux-arm64.tar.gz"
-      sha256 "3ef3bce1603d748001f69bc1a5667100ffa1d6cd27b7fbe3522dbe23b0e848c8"
+      url "https://github.com/danReynolds/release-kit/releases/download/v0.4.0/rk-0.4.0-linux-arm64.tar.gz"
+      sha256 "31b449c66aa4321b7e023979286c3295938d8ac7486bc3e4f1a5949af80df348"
     end
     on_intel do
-      url "https://github.com/danReynolds/release-kit/releases/download/v0.3.1/rk-0.3.1-linux-x64.tar.gz"
-      sha256 "806bddcc6e4c628e83fb848003b22c586b9da7eb6e8834021881f93f4dd61577"
+      url "https://github.com/danReynolds/release-kit/releases/download/v0.4.0/rk-0.4.0-linux-x64.tar.gz"
+      sha256 "408b0578972602e4080d30b0616eaf6c4edbbd8c064b24fad87d147c0a17faa1"
     end
   end
 
